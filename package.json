@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@ffmpeg/core": "^0.12.6",
-    "@ffmpeg/ffmpeg": "^0.12.10",
+    "@ffmpeg/ffmpeg": "^0.13.0",
     "color": "^5.0.0",
     "just-random-integer": "^4.2.0",
     "resource-loader": "4.0.0-rc4"
